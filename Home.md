@@ -1,1 +1,3 @@
-Welcome to the wsdl2cpp wiki!
+Current target platform is Debian based Linux distributions
+
+More to come...
