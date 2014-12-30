@@ -1,4 +1,4 @@
-Current target platform is Debian based Linux distributions
+Current target platforms are Debian based Linux distributions and Win32.
 
 Leverages the following libraries
 * libcurl
